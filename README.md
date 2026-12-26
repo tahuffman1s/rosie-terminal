@@ -49,3 +49,10 @@ Reads/writes none. Spawns `/bin/sh` with `TERM=xterm`. `EROS_TERM_CMD` (sim/test
 - Content updates use `Change::Content` (the SDK planner diffs the frame into partial
   refreshes); damage `full` becomes `Change::Screen` plus a requested full refresh.
 - Wide (CJK) characters are treated as one cell; colours are dropped.
+
+## Releases
+
+A push to `main` with a new version in `app.toml` (and the same in `Cargo.toml`) is tested, built and
+released here as `v<version>` by the workflow all of Rosie's apps share
+([rosie-apps](https://github.com/tahuffman1s/rosie-apps), `app.yml`). Rosie's store, whose signed
+index rosie-apps keeps, takes the latest release from here.

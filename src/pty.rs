@@ -345,9 +345,9 @@ mod tests {
             std::thread::sleep(Duration::from_millis(10));
         }
         let all: Vec<String> = (0..10).map(|r| s.term.screen.row_text(r)).collect();
-        // Typed-ahead input may be echoed before the prompt, so "42" can follow "$ ".
+        // Typed-ahead input may be echoed before the prompt, so "42" can follow "$ " (root: "# ").
         assert!(
-            all.iter().any(|l| l.trim_start_matches("$ ") == "42"),
+            all.iter().any(|l| l.trim_start_matches(['$', '#', ' ']) == "42"),
             "{all:?}"
         );
     }
