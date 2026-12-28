@@ -1,6 +1,6 @@
 [package]
 name = "rosie-terminal"
-version = "0.2.6"
+version = "0.2.7"
 edition = "2021"
 license = "AGPL-3.0-or-later"
 repository = "https://github.com/tahuffman1s/rosie-terminal"
@@ -15,7 +15,7 @@ path = "src/main.rs"
 [dependencies]
 libc = "0.2.191"
 vte = "0.15.0"
-rosie-app = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "c18d6b656720" }
+rosie-app = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "ef282de03305" }
 
 [dev-dependencies]
 png = "0.18.1"
